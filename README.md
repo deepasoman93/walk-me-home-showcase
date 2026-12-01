@@ -19,6 +19,10 @@ Walk Me Home is a personal safety web and Android application. It helps people t
 - **Android check-ins** — optional notifications at two and five minutes after leaving a conversation, including when the app is closed.
 - **Light and dark themes** — support different viewing preferences.
 
+Design preview — AI audio/video calls are not available in the public release.
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/10c64ecc-11c5-4141-94cb-1c9702730fab" />
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/78091679-cf6c-4a89-90ac-0ef76d26f42d" />
+
 ## Technologies
 
 - Flutter and Dart
@@ -38,6 +42,5 @@ AI responses can be imperfect. Walk Me Home does not dispatch emergency services
 
 [theopencontactdesk@gmail.com](mailto:theopencontactdesk@gmail.com)
 
-<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/10c64ecc-11c5-4141-94cb-1c9702730fab" />
-<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/78091679-cf6c-4a89-90ac-0ef76d26f42d" />
+
 
